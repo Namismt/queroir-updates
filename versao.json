@@ -5,14 +5,14 @@
   "packageName": "com.queroir.app",
   "canal": "beta",
   "disponivel": false,
-  "versao": "1.0.1",
-  "versionCode": 3,
+  "versao": "1.1.0",
+  "versionCode": 4,
   "obrigatoria": false,
   "dataPublicacao": null,
   "downloadUrl": "",
   "novidades": [
-    "Sistema de atualizacoes remotas",
+    "Novo visual",
     "Painel de atualizacoes no Perfil",
-    "Preparacao para futuras atualizacoes do APK"
+    "Preços dos lugares colocados"
   ]
 }
