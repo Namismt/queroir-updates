@@ -4,15 +4,22 @@
   "nome": "QueroIr",
   "packageName": "com.queroir.app",
   "canal": "beta",
-  "disponivel": false,
+  "disponivel": true,
   "versao": "1.1.0",
   "versionCode": 4,
   "obrigatoria": false,
-  "dataPublicacao": null,
+  "dataPublicacao": "2026-12-10",
   "downloadUrl": "https://expo.dev/accounts/namizita/projects/QueroIr/builds/92b8b483-3dbd-4d66-9281-6680c2c76f60",
   "novidades": [
-    "Novo visual",
-    "Painel de atualizacoes no Perfil",
-    "Preços dos lugares colocados"
+    "Nova identidade visual",
+    "Novo logo e animacao de abertura",
+    "Temas claro e escuro",
+    "Navegacao flutuante modernizada",
+    "Marcadores personalizados no mapa",
+    "Nova secao Nao voltaria",
+    "Precos automaticos dos estabelecimentos",
+    "Melhorias nas listas e colecoes",
+    "Perfil personalizado",
+    "Copia de seguranca local"
   ]
 }
