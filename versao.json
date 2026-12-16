@@ -1,4 +1,3 @@
-
 {
   "schemaVersion": 1,
   "nome": "QueroIr",
@@ -9,7 +8,7 @@
   "versionCode": 8,
   "obrigatoria": false,
   "dataPublicacao": "2026-12-16",
-  "downloadUrl": "https://expo.dev/accounts/namizita/projects/QueroIr/builds/9ab7c0b0-3c86-4fc8-929c-26fbe329c277",
+  "downloadUrl": "https://expo.dev/accounts/namizita/projects/QueroIr/builds/e02e543b-dbe9-48bb-9d91-d8e755e0ef96",
   "novidades": [
     "Novo sistema de login e cadastro",
     "Integração com Google",
@@ -20,6 +19,11 @@
     "Migração dos dados anteriores",
     "Backup individual",
     "Gerenciamento de perfil e conta",
+    "Descoberta gastronômica personalizada",
+    "Recomendações baseadas em preferências",
+    "Recomendações baseadas no histórico de visitas",
+    "Melhorias na diversidade das recomendações",
+    "Otimização das buscas e do consumo de APIs",
     "Melhorias de segurança e privacidade"
   ]
 }
