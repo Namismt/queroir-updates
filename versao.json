@@ -4,16 +4,18 @@
   "packageName": "com.queroir.app",
   "canal": "beta",
   "disponivel": true,
-  "versao": "2.1.0",
-  "versionCode": 7,
+  "versao": "2.2.0",
+  "versionCode": 8,
   "obrigatoria": false,
-  "dataPublicacao": "2026-12-15",
-  "downloadUrl": "https://expo.dev/accounts/namizita/projects/QueroIr/builds/05ef1a03-d95c-43c0-92d0-6dc2c4def230",
+  "dataPublicacao": "2026-12-16",
+  "downloadUrl": "LINK_DA_NOVA_BUILD",
   "novidades": [
-    "Nova identidade visual da Borali",
-    "Novo icone do aplicativo",
-    "Nova abertura animada",
-    "Renovacao da marca"
+    "Novo sistema de login e cadastro",
+    "Integração com Google",
+    "Recuperação de senha",
+    "Armazenamento individual por conta",
+    "Migração dos dados anteriores",
+    "Gerenciamento de perfil e conta",
+    "Melhorias de segurança e privacidade"
   ]
-  
 }
